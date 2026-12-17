@@ -1,4 +1,7 @@
-statement = input("Enter a statement: ")
-unique_character_count = len(set(statement))
+from collections import Counter
 
-print(f"Number of unique characters: {unique_character_count}")
+statement = input("Enter a statement: ")
+character_counts = Counter(statement)
+
+for character, count in character_counts.items():
+    print(f"{character!r}: {count}")

@@ -1,0 +1,5 @@
+print("Hello, World!")
+print("This is a puchu")
+print("I am 5 years old")
+print("I live in Jaipur")
+print("bye")

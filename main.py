@@ -1,0 +1,6 @@
+print("Hello World")
+print(2026)
+print(11+21)
+print(21*10)
+print(49/7)
+print("bye")
